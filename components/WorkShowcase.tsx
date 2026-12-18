@@ -33,33 +33,59 @@ interface Project {
 
 const realProjects: Project[] = [
   {
-    id: "sri-ai-business-os",
-    badge: "AUTONOMOUS ENTERPRISE OS",
-    badgeColor: "from-cyan-400 via-indigo-500 to-fuchsia-500",
-    title: "Sri AI Business OS",
-    subtitle: "Full-stack multi-tenant autonomous business operating system with AI intake & governance gates",
+    id: "sr-books-erp",
+    badge: "CLOUD ERP PLATFORM",
+    badgeColor: "from-cyan-400 via-blue-500 to-indigo-600",
+    title: "SR-Books ERP — Cloud Accounting, GST & Workforce Suite",
+    subtitle: "28-module, 4-workspace cloud ERP replacing manual spreadsheets across GST accounting, site operations, and payroll",
     description:
-      "Enterprise autonomous operating system coordinating unstructured customer requests, multi-tenant workspace isolation, and automated task execution. Features Gemini 2.5 Flash intake parsing, deterministic governance risk gating (TODO vs. NEEDS_REVIEW), role-based access control (RBAC), and persistent cloud PostgreSQL/SQLite storage.",
+      "Led end-to-end product architecture, business workflow mapping, and deployment of a 28-module cloud ERP covering GST Accounting, Site Operations, Labour/Payroll, and Governance. Automated GST invoicing (CGST/SGST/IGST), GSTR-1/GSTR-3B reporting, maker-checker approval queues, RBAC permissions, and bulk Excel import/export.",
     architectureSteps: [
-      "Inbound Customer Intake Webhook ingests raw customer inquiries and operational task requests.",
-      "Google Gemini AI entity extraction analyzes request urgency, matches project context, and assigns staff roles.",
-      "Deterministic Governance Gate automatically intercepts high-impact or ambiguous commercial actions for executive review.",
-      "Next.js App Router frontend provides real-time workspace dashboards, task triage boards, and audit logging.",
+      "Accounting & GST Workspace: Automated CGST/SGST/IGST invoicing, ledger tracking, and CA-ready GSTR-1 & GSTR-3B reporting.",
+      "Site Operations & Fleet Workspace: Project costing, yard inventory tracking, machinery custody, and daily site expense workflows.",
+      "Labour & Contractors Workspace: Daily muster rolls, skilled/unskilled wage registers, advances, and contractor compliance.",
+      "Governance & Security: Multi-tier Role-Based Access Control (RBAC), maker-checker approvals, and non-destructive audit trails.",
     ],
     metrics: [
-      { label: "Intake Processing", value: "< 1.5s", color: "text-cyan-400" },
-      { label: "Governance Accuracy", value: "99.2%", color: "text-emerald-400" },
-      { label: "Architecture", value: "Multi-Tenant", color: "text-purple-400" },
+      { label: "Platform Scale", value: "28 Modules", color: "text-cyan-400" },
+      { label: "Workspaces", value: "4 Core Suites", color: "text-emerald-400" },
+      { label: "Data Workflows", value: "Bulk Excel/CSV", color: "text-purple-400" },
     ],
     techStack: [
-      "Next.js 15 (App Router)",
-      "FastAPI (Python 3.12)",
-      "Gemini AI API",
-      "PostgreSQL / Neon",
-      "Tailwind CSS",
-      "RBAC Security",
+      "AI-Assisted Architecture",
+      "Cloud ERP Workflows",
+      "GST & Payroll Ops",
+      "RBAC & Approvals",
+      "Excel / CSV Automation",
     ],
-    githubUrl: "https://github.com/Srimani26/Sri-AI-Business-OS",
+    isFlagship: true,
+  },
+  {
+    id: "standard-esign",
+    badge: "DIGITAL SIGNATURE SAAS",
+    badgeColor: "from-indigo-400 via-violet-500 to-fuchsia-500",
+    title: "Standard e-Sign — Multi-Tenant Digital Signature & Audit Platform",
+    subtitle: "End-to-end document signing workflow platform with QR verification, multi-party routing, and automated dispatch",
+    description:
+      "Designed and shipped a multi-tenant digital signature platform enabling document preparation, reusable templates, sequential and parallel multi-party signing flows, and mobile-first signer portals. Structured tamper-evident signing records with document hashing, QR verification, passcode gating, and automated email/WhatsApp notifications.",
+    architectureSteps: [
+      "Document Preparation: Reusable agreement templates, field placement, and multi-format document conversion workflows.",
+      "Multi-Party Signing Portal: Mobile-first signer links supporting sequential/parallel routing and optional passcode gating.",
+      "Audit & Verification: Tamper-evident signing records with document hashing, public QR verification, and consent-based selfie/location capture.",
+      "Automated Dispatch: Integrated email and WhatsApp notifications for signature requests and completed documents.",
+    ],
+    metrics: [
+      { label: "Signing Flow", value: "Multi-Party", color: "text-cyan-400" },
+      { label: "Verification", value: "QR + Hash Audit", color: "text-emerald-400" },
+      { label: "Dispatch", value: "Email & WhatsApp", color: "text-purple-400" },
+    ],
+    techStack: [
+      "Product Architecture",
+      "Digital Signing Workflows",
+      "QR Verification",
+      "Email & WhatsApp API",
+      "Multi-Tenant SaaS",
+    ],
     isFlagship: true,
   },
   {
@@ -161,10 +187,10 @@ const realProjects: Project[] = [
   },
   {
     id: "smart-magic-mirror",
-    badge: "ACADEMIC INNOVATION",
+    badge: "COLLEGE PROJECT",
     badgeColor: "from-slate-500 to-zinc-600",
     title: "Smart Magical Mirror using Image Processing",
-    subtitle: "Real-time image processing mirror displaying personalized contextual overlays",
+    subtitle: "B.E. College Project — Real-time image processing mirror displaying personalized contextual overlays",
     description:
       "Academic capstone project (Jan 2022 – May 2022) — engineered a smart mirror system using real-time image processing in Python to detect user presence and project personalized information overlays.",
     architectureSteps: [
@@ -188,9 +214,9 @@ export default function WorkShowcase() {
     activeTab === "all"
       ? realProjects
       : activeTab === "automation"
-      ? realProjects.filter((p) => p.id === "sri-ai-business-os" || p.id === "zoho-quotation-engine" || p.id === "google-ads-auditor")
+      ? realProjects.filter((p) => p.id === "sr-books-erp" || p.id === "standard-esign" || p.id === "zoho-quotation-engine" || p.id === "google-ads-auditor")
       : activeTab === "web"
-      ? realProjects.filter((p) => p.id === "sri-ai-business-os" || p.id === "shopify-storefront" || p.id === "monsterfoods-app")
+      ? realProjects.filter((p) => p.id === "sr-books-erp" || p.id === "standard-esign" || p.id === "shopify-storefront" || p.id === "monsterfoods-app")
       : realProjects.filter((p) => p.id === "smart-magic-mirror");
 
   return (
@@ -213,10 +239,10 @@ export default function WorkShowcase() {
         {/* Filter Tabs */}
         <div className="flex items-center gap-2 p-1.5 rounded-full bg-[#0a0a24]/90 border border-white/10 self-start md:self-end backdrop-blur-xl">
           {[
-            { id: "all", label: "All Projects (5)" },
+            { id: "all", label: "All Projects (6)" },
             { id: "automation", label: "Automation & AI" },
-            { id: "web", label: "Web Apps & E-Com" },
-            { id: "academic", label: "Academic" },
+            { id: "web", label: "Platforms & Web" },
+            { id: "academic", label: "College Project" },
           ].map((tab) => (
             <button
               key={tab.id}

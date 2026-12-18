@@ -54,10 +54,30 @@ export default function Experience() {
 
           <div className="space-y-4 pt-6">
             <p className="text-sm text-slate-300 leading-relaxed">
-              First technical hire on a newly formed in-house tech team; lead two team members on CRM automation, Google Ads intelligence, and e-commerce development.
+              First technical hire on a newly formed in-house tech team; lead two team members across AI automation, internal ERP &amp; e-signature platforms, CRM automation, Google Ads intelligence, and e-commerce development.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
+              <div className="p-4 rounded-2xl bg-black/40 border border-white/[0.06] space-y-1.5">
+                <div className="flex items-center gap-2 text-xs font-bold text-indigo-400 font-mono">
+                  <CheckCircle2 className="w-4 h-4 text-indigo-400" />
+                  <span>SR-Books ERP (28-Module Cloud ERP)</span>
+                </div>
+                <p className="text-xs text-slate-300 leading-relaxed">
+                  Led end-to-end product architecture and deployment of a 28-module, 4-workspace cloud ERP covering GST Accounting, Site Operations, Labour/Payroll, and RBAC Governance.
+                </p>
+              </div>
+
+              <div className="p-4 rounded-2xl bg-black/40 border border-white/[0.06] space-y-1.5">
+                <div className="flex items-center gap-2 text-xs font-bold text-fuchsia-400 font-mono">
+                  <CheckCircle2 className="w-4 h-4 text-fuchsia-400" />
+                  <span>Standard e-Sign (Digital Signature SaaS)</span>
+                </div>
+                <p className="text-xs text-slate-300 leading-relaxed">
+                  Designed and shipped a multi-tenant digital signature platform with multi-party signing flows, QR code verification, tamper-evident audit records, and email/WhatsApp dispatch.
+                </p>
+              </div>
+
               <div className="p-4 rounded-2xl bg-black/40 border border-white/[0.06] space-y-1.5">
                 <div className="flex items-center gap-2 text-xs font-bold text-cyan-400 font-mono">
                   <CheckCircle2 className="w-4 h-4 text-cyan-400" />

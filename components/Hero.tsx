@@ -51,7 +51,7 @@ export default function Hero() {
         </h1>
 
         <div className="text-slate-300 text-base sm:text-lg lg:text-xl max-w-3xl mx-auto leading-relaxed font-normal">
-          Hi, I&apos;m <strong>Srimanikandan K</strong>. I engineer business-critical automation systems: creator of <strong>Sri AI Business OS</strong>, architect of a <strong>4-layer Zoho CRM quotation automation system</strong> (&lt;1 min turnaround, 0 manual errors), and engineer of a live <strong>Google Ads AI Auditor</strong> that flagged ₹4,952 in wasted ad spend in 8 days at ₹0 operating cost.
+          Hi, I&apos;m <strong>Srimanikandan K</strong>. I engineer business-critical automation systems and AI-driven platforms: architect of <strong>SR-Books ERP</strong> (28-module cloud accounting &amp; operations suite) and <strong>Standard e-Sign</strong> (multi-tenant digital signature platform), creator of a <strong>4-layer Zoho CRM quotation automation system</strong> (&lt;1 min turnaround, 0 manual errors), and engineer of a live <strong>Google Ads AI Auditor</strong> that flagged ₹4,952 in wasted ad spend in 8 days at ₹0 operating cost.
         </div>
 
         {/* Primary Call to Action Buttons */}
@@ -180,7 +180,7 @@ export default function Hero() {
                   <span>Core Expertise</span>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-normal">
-                  Sri AI Business OS, 4-layer Zoho CRM quotation automation, Gemini AI integration, Google Ads intelligence pipelines, and Shopify theme development.
+                  SR-Books ERP, Standard e-Sign, 4-layer Zoho CRM quotation automation, Gemini AI integration, Google Ads intelligence pipelines, and Shopify theme development.
                 </p>
               </div>
 
@@ -200,7 +200,7 @@ export default function Hero() {
                   <span>Production Stack</span>
                 </div>
                 <p className="text-xs sm:text-sm text-slate-300 leading-relaxed font-normal">
-                  Python, JavaScript, Next.js 15, FastAPI, Gemini AI, Zoho Deluge, Zoho CRM, Google Apps Script, Vue.js, React.js, Shopify Liquid.
+                  Gemini AI, AI-Assisted Workflows, Zoho Deluge, Zoho CRM, Google Apps Script, JavaScript, Vue.js, React.js, Shopify Liquid, REST APIs.
                 </p>
               </div>
             </div>

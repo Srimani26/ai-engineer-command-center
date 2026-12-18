@@ -23,7 +23,7 @@ const skillCategories: SkillCategory[] = [
       { name: "Gemini AI Integration", level: "Production" },
       { name: "Workflow Automation (14+ Rules)", level: "Advanced" },
       { name: "Chrome Extensions", level: "Specialist" },
-      { name: "Low-Code / Vibe Coding", level: "Advanced" },
+      { name: "AI-Assisted Workflows", level: "Advanced" },
     ],
   },
   {

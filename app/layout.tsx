@@ -4,11 +4,12 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Srimanikandan K — AI Automation Engineer & Systems Architect",
   description:
-    "Official portfolio of Srimanikandan K. AI Automation Engineer building Sri AI Business OS, 4-layer Zoho CRM quotation automation systems, AI-powered Google Ads audit pipelines, and live Shopify storefronts.",
+    "Official portfolio of Srimanikandan K. AI Automation Engineer building SR-Books ERP, Standard e-Sign, 4-layer Zoho CRM quotation automation systems, AI-powered Google Ads audit pipelines, and live Shopify storefronts.",
   keywords: [
     "Srimanikandan K",
     "AI Automation Engineer",
-    "Sri AI Business OS",
+    "SR-Books ERP",
+    "Standard e-Sign",
     "Zoho CRM Automation",
     "Zoho Deluge",
     "Google Ads AI Auditor",
